@@ -58,7 +58,7 @@ step — this skill tells you what to study; that one tells you how to build.
 | `search_screens` | Screens across the whole library. `mode="keyword"` matches screen names + filters (flow, screen_type, element, app_id); `mode="semantic"` searches by meaning/visual language | Gather design references for one screen type |
 | `get_screen` | One screen in full + up to 5 visually similar screens from other apps. Accepts `screen_ref` = `app_id/screen_id` (what appllama.io's "Copy Screen ID" produces) | The user pasted a screen ref; or drill into one reference |
 | `list_flows` | The flow taxonomy with screen/app counts | Discover what flows exist for a category |
-| `get_flow_apps` | Apps containing a flow, top revenue first | Find the best examples of one flow |
+| `get_flow_apps` | Apps containing a flow, featured apps first; `sort` for revenue, downloads, rating, … | Find the best examples of one flow |
 | `list_ui_elements` | ~38 UI-element families with counts (one call) | Vocabulary for element-level research |
 | `get_element_screens` | Screens featuring an element family | Study how winners build one component |
 | `list_my_boards` | The member's own appllama.io boards (screens / apps / flows) | Find their curation first |

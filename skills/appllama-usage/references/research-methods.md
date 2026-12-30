@@ -9,9 +9,10 @@ like?".
 1. `list_flows(query="onboarding")` — or browse the taxonomy — to find the
    exact flow names and their footprint (screens/apps counts tell you how
    universal a flow is).
-2. `get_flow_apps(flow="Paywall")` — the apps that contain it, top revenue
-   first, each with its screen count *inside that flow*. A 9-screen paywall
-   flow from a $2M/mo app is a masterclass; read it.
+2. `get_flow_apps(flow="Paywall")` — the apps that contain it, featured
+   apps first (`sort="revenue"` for the top earners), each with its screen
+   count *inside that flow*. A 9-screen paywall flow from a $2M/mo app is a
+   masterclass; read it.
 3. `list_app_screens(app_id=…, flow=…)` — the flow itself, in order. Study
    3–5 apps' versions of the same flow side by side and chart the common
    spine: step count, what each step asks vs. gives, where friction is
